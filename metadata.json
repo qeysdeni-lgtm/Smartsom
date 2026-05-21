@@ -1,0 +1,8 @@
+{
+  "name": "Remix: SMARSOM",
+  "description": "Modern AI-focused global platform. Explore Somali and international AI tools, study coding and video editing, run AI scripts, hire tech talent, and access expert guidance.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
